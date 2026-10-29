@@ -5,7 +5,8 @@
 First release.
 
 - User backend that authenticates users against the IMAP server of their email domain; no other app needed
-- Domain mappings with IMAP server, encryption, login prefix, login domain, groups, quota and optional user IDs without domain
+- Domain mappings with IMAP server, encryption, login prefix, login domain, groups, quota and optional user IDs without
+  domain
 - Users are created on their first login with display name, email address (the IMAP login), groups and quota
 - Existing users keep their account and user ID when the settings of their domain change
 - Logins whose user ID belongs to another account or backend are refused
