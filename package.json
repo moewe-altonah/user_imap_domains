@@ -1,6 +1,6 @@
 {
   "name": "user_imap_domains",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "private": true,
   "description": "Admin settings frontend of the Nextcloud app IMAP Multi-Domain Login",
   "license": "MIT",

@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file. See
 [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.0.3](https://github.com/moewe-altonah/user_imap_domains/compare/v0.0.2...v0.0.3) (2026-12-01)
+
+
+### Bug Fixes
+
+- add krankerl.toml + composer.json
+  ([d50deb7](https://github.com/moewe-altonah/user_imap_domains/commit/d50deb78e087b7cd9a3ddc4d52a803d4e7a8e8b6))
+
 ## 0.0.2 (2026-12-01)
 
 
