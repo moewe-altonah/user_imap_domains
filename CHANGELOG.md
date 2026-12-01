@@ -1,5 +1,28 @@
 # Changelog
 
+All notable changes to this project will be documented in this file. See
+[commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
+
+## 0.0.2 (2026-12-01)
+
+
+### Features
+
+- add pre-commit hooks
+  ([f94581d](https://github.com/moewe-altonah/user_imap_domains/commit/f94581d1a09fc258d2d5e9cf1fc5bfa8bd001698))
+- downgrade version to 0.0.1
+  ([aae12d2](https://github.com/moewe-altonah/user_imap_domains/commit/aae12d233bee4abbb0b2b1eed48068ba99ae0c4a))
+- first version
+  ([2a711ba](https://github.com/moewe-altonah/user_imap_domains/commit/2a711bac86bcf301353cc63ed2396c8ea073e669))
+
+
+### Bug Fixes
+
+- ignore all javascript files
+  ([25776dd](https://github.com/moewe-altonah/user_imap_domains/commit/25776dd5751e14414e657ebd8258f47e67abd869))
+- remove Typscript dependency
+  ([599939d](https://github.com/moewe-altonah/user_imap_domains/commit/599939d6d4d08bf40fb28ae21db9eb0fec0f9a80))
+
 ## 0.0.1
 
 First release.
