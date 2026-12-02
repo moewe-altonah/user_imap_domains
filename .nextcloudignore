@@ -43,3 +43,4 @@ playwright.config.js
 vitest.config.js
 tsconfig.json
 tsconfig.json.license
+.pre-commit-config.yaml
