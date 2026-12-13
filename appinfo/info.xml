@@ -11,7 +11,7 @@ Users who log in for the first time are created automatically, added to the conf
 No other app is needed. Users of the app *External user authentication* (`user_external`) can be imported.]]></description>
 	<version>0.0.4</version>
 	<licence>mit</licence>
-	<author></author>
+	<author>dreknix@proton.me</author>
 	<namespace>UserImapDomains</namespace>
 	<types>
 		<prelogin/>
