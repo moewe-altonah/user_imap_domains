@@ -147,6 +147,18 @@ warnings that need attention first.
 - `src/`: admin settings in Vue 3 with `@nextcloud/vue`, built to `js/` with `npm run build` (or `npm run watch`). The
   build output in `js/` is not tracked in git.
 
+## Release process
+
+- Bump versions in:
+  - `appinfo/info.xml`
+  - `package.json`
+- Update `./CHANGELOG.md`
+- Create git tag in form of `v0.1.2` (the leading `v` is important !)
+- `git push --tags`
+- Create a release from the new tag, either from the
+  - [GitHub web interface](https://github.com/moewe-altonah/user_imap_domains/releases/new)
+  - of with the gh cli
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
