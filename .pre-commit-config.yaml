@@ -11,7 +11,7 @@ repos:
         stages: [commit-msg]
 
   - repo: https://github.com/betterleaks/betterleaks
-    rev: v2.0.0-rc.16
+    rev: v2.0.0-rc.21
     hooks:
       - id: betterleaks
 
@@ -23,6 +23,14 @@ repos:
       - id: check-added-large-files
       - id: check-xml
 
+  - repo: local
+    hooks:
+      - id: validate_info_xml
+        name: Validate appinfo/info.xml
+        language: unsupported
+        entry: xmllint --noout --schema /tmp/info.xsd appinfo/info.xml
+        files: ^appinfo/info.xml$
+
   - repo: https://github.com/adrienverge/yamllint
     rev: v1.38.0
     hooks:
@@ -30,6 +38,6 @@ repos:
 
   # https://github.com/rvben/rumdl-pre-commit
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: v0.3.10
+    rev: v0.4.2
     hooks:
       - id: rumdl-fmt
